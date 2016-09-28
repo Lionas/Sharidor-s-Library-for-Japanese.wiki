@@ -57,7 +57,7 @@ Twitter、または、ゲーム内メール等にて、参加希望の旨を、@
 
 スクリーンショットを撮影し、画像を加工して指定のテキスト化ツールを使ってテキストを作成し、1冊に属する全ページを一つのテキストにまとめた上で校正して、その元となる画像をZip圧縮した後、Discord上の所定のチャンネルへアップロードすると完了となります。
 
-詳細の方法については、別途解説ページを用意致します。
+詳細の方法については、[別途説明ページ](https://github.com/Lionas/Sharidor-s-Library-for-Japanese/wiki/%E4%BD%9C%E6%A5%AD%E6%89%8B%E9%A0%86%EF%BC%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%90%91%E3%81%91%EF%BC%89)を用意致します。
 
 # 成果
 Discordにアップロードして頂く成果物は、下記のファイルを含んだZIPファイルになります。
@@ -67,7 +67,7 @@ Discordにアップロードして頂く成果物は、下記のファイルを�
 
 これらをまとめたZIPファイルをDiscord上の所定のチャンネルにアップロードして頂きます。
 
-所定のチャンネルにつきましては、別途解説ページを用意致します。
+所定のチャンネルにつきましては、別途説明ページを用意致します。
 
 # 権利表記
 Published by DMM GAMES © 2016 ZeniMax Media Inc. The Elder Scrolls® Online developed by ZeniMax Online Studios LLC, a ZeniMax Media company. ZeniMax, The Elder Scrolls, ESO, ESO Plus, Tamriel Unlimited, Bethesda, Bethesda Softworks and related logos are registered trademarks or trademarks of ZeniMax Media Inc. in the US and/or other countries. All Rights Reserved.
