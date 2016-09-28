@@ -31,7 +31,7 @@
 Twitter、または、ゲーム内メール等にて、参加希望の旨を、@lionas(Twitter)/@lionasjp(ESO)までお知らせください。
 折り返しDiscordへの招待など、詳細についてご連絡差し上げます。
 
-# メンバー
+# メンバー（参加順）
 * @lionas
 * @aisyaeso
 * @mameco_mametaro
