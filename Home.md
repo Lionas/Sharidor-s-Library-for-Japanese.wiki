@@ -67,7 +67,7 @@ Discordにアップロードして頂く成果物は、下記のファイルを�
 
 これらをまとめたZIPファイルをDiscord上の所定のチャンネルにアップロードして頂きます。
 
-所定のチャンネルにつきましては、別途説明ページを用意致します。
+所定のチャンネルにつきましては、[別途説明ページ](https://github.com/Lionas/Sharidor-s-Library-for-Japanese/wiki/3.-Discord%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E4%B8%80%E8%A6%A7)を用意致します。
 
 # 権利表記
 Published by DMM GAMES © 2016 ZeniMax Media Inc. The Elder Scrolls® Online developed by ZeniMax Online Studios LLC, a ZeniMax Media company. ZeniMax, The Elder Scrolls, ESO, ESO Plus, Tamriel Unlimited, Bethesda, Bethesda Softworks and related logos are registered trademarks or trademarks of ZeniMax Media Inc. in the US and/or other countries. All Rights Reserved.
