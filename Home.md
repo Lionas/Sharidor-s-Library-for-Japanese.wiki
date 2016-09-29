@@ -51,7 +51,7 @@ Twitter、または、ゲーム内メール等にて、参加希望の旨を、@
 
 スクリーンショットを撮影し、画像を加工してZip圧縮した後、Discord上の所定のチャンネルへアップロードすると完了となります。
 
-詳細の方法については、[別途説明ページ](https://github.com/Lionas/Sharidor-s-Library-for-Japanese/wiki/%E4%BD%9C%E6%A5%AD%E6%89%8B%E9%A0%86%EF%BC%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%90%91%E3%81%91%EF%BC%89)を用意致します。
+詳細の方法については、[別途説明ページ](https://github.com/Lionas/Sharidor-s-Library-for-Japanese/wiki/1.-%E4%BD%9C%E6%A5%AD%E6%89%8B%E9%A0%86%EF%BC%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E5%90%91%E3%81%91%EF%BC%9A%E4%BD%9C%E6%88%90%E4%B8%AD%EF%BC%89)を用意致します。
 
 ## 推奨の作業ペース
 1週間あたり、1～2分類（おおよそ10～20冊）以上が望ましい。慣れると10冊で約1時間の作業時間と考えています。
